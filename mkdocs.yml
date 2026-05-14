@@ -1,0 +1,25 @@
+site_name: Trabalho 3 - Lakehouse Databricks
+site_description: Documentação do pipeline medalhão com Databricks Free Edition
+site_author: Aluno
+
+theme:
+  name: material
+  language: pt-BR
+
+nav:
+  - Início: index.md
+  - Arquitetura: arquitetura.md
+  - Execução: execucao.md
+  - Job: job.md
+  - Camadas:
+      - Landing: camadas/landing.md
+      - Bronze: camadas/bronze.md
+      - Silver: camadas/silver.md
+      - Gold: camadas/gold.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - fenced_code
